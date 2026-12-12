@@ -172,9 +172,51 @@ nav.tabs button.plus svg.i{width:24px;height:24px;stroke-width:2}
 .traygrid{display:grid;gap:4px}
 .slot-empty{border:1px dashed var(--line2);border-radius:14px;display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;color:var(--text3);background:none;font-size:12px;min-height:70px}
 .layoutsum{font-family:var(--serif);font-size:18px;margin:-4px 0 4px}
-.lp{display:grid;gap:6px;justify-content:center;margin:2px 0 16px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--surface2)}
-.lp .t{border:1px solid var(--gold-line);border-radius:5px;padding:4px;display:grid;gap:2px;justify-content:center;align-content:center}
-.lp .d{width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.8}
+.q{margin-bottom:20px}
+.qt{font-family:var(--serif);font-size:19px;margin-bottom:10px}
+.dims{display:flex;align-items:flex-end;gap:10px}
+.dims .dim{flex:1}
+.dims .dl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);font-weight:600;margin-bottom:6px;text-align:center}
+.dims .x{font-family:var(--serif);font-size:22px;color:var(--text3);padding-bottom:10px}
+.stepper{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:var(--surface2);overflow:hidden;height:48px}
+.stepper button{width:46px;height:100%;border:0;background:none;color:var(--gold);font-size:22px;line-height:1;flex:none}
+.stepper button:active{background:var(--gold-soft)}
+.stepper input{flex:1;min-width:0;width:40px;border:0;background:none;text-align:center;font-family:var(--serif);font-size:21px;outline:none;-moz-appearance:textfield;padding:0}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.stepper.sm{height:40px;width:128px;flex:none}
+.stepper.sm button{width:36px;font-size:19px}
+.stepper.sm input{font-size:18px}
+.mvrow{display:flex;align-items:center;gap:10px}
+.mvrow .allbtn{background:none;border:0;color:var(--gold);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:6px 2px}
+.mvgroup{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);font-weight:600;margin:16px 0 4px}
+.mvsum{position:sticky;bottom:-20px;background:var(--surface);border-top:1px solid var(--line);margin:10px -20px 0;padding:12px 20px;font-size:14px}
+.optrow{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.optrow .grow b{font-weight:600}
+.vtray{border:1px solid var(--line2);border-radius:14px;padding:12px 14px;margin-bottom:12px;background:var(--surface2)}
+.vtray .vh{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.vtray .vh h3{font-size:18px;flex:1}
+.cap{height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin:2px 0 8px}
+.cap i{display:block;height:100%;background:var(--gold)}
+.ytable{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;font-size:14px;margin-top:14px}
+.ytable>div{padding:9px 0 9px 12px;border-top:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ytable>div.n{text-align:left;padding-left:0;white-space:normal}
+.ytable>div.h{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);font-weight:600;border-top:0;padding-top:0}
+.ytable>div.t{font-weight:700;border-top:1px solid var(--line2)}
+.ytable .gold{color:var(--gold)}
+.ytable .miss{color:var(--text3)}
+.wtable{display:grid;grid-template-columns:minmax(0,1fr) 92px 92px;gap:0 8px;align-items:center}
+.wtable>.h{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);font-weight:600;padding-bottom:6px;text-align:center}
+.wtable>.h:first-child{text-align:left}
+.wtable>.n{padding:10px 0;border-top:1px solid var(--line)}
+.wtable>.c{padding:8px 0;border-top:1px solid var(--line)}
+.wtable input{width:100%;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:9px 8px;min-height:44px;font-size:16px;text-align:center;outline:none}
+.wtable input:focus{border-color:var(--gold-line)}
+.wtot{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:14px 0;font-size:14px}
+.wtot b{font-family:var(--serif);font-size:18px;font-weight:500}
+.lp{display:grid;gap:8px;justify-content:center;align-items:start;overflow-x:auto;margin:2px 0 16px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--surface2)}
+.lp .t{border:1px solid var(--gold-line);border-radius:6px;padding:var(--pad);display:grid;gap:var(--g);width:max-content}
+.lp .d{width:var(--d);height:var(--d);border-radius:50%;background:var(--gold);opacity:.85}
+.lp .tb{border:1px solid var(--gold-line);border-radius:5px}
 .lp .e{border:1px dashed var(--line2);border-radius:5px}
 .lpsum{text-align:center;font-size:13px;color:var(--text2);margin:-8px 0 16px}
 .cell{aspect-ratio:1;border-radius:50%;border:1px dashed var(--line2);background:transparent;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;padding:0;min-width:0;overflow:hidden;letter-spacing:.04em}
@@ -265,7 +307,7 @@ const STAGES = ['Empty','Clone','Veg','Flower','Flush','Dry','Cure'];
 const LIGHTS = ['18/6','20/4','24/0','12/12','11/13','Off'];
 const LOG_TYPES = {
   water:{label:'Water', ico:'drop'}, feed:{label:'Feed', ico:'flask'}, topdress:{label:'Top-dress', ico:'sprout'},
-  env:{label:'Environment', ico:'thermo'}, ipm:{label:'IPM', ico:'bug'}, harvest:{label:'Harvest', ico:'shears'}, note:{label:'Note', ico:'note'}
+  env:{label:'Environment', ico:'thermo'}, ipm:{label:'IPM', ico:'bug'}, harvest:{label:'Harvest', ico:'shears'}, note:{label:'Note', ico:'note'}, move:{label:'Moved plants', ico:'rooms', auto:true}
 };
 const WIDGETS = {
   alerts:{label:'Alerts', desc:'Overdue tasks, off-target readings, spray warnings, backup reminder'},
@@ -320,7 +362,7 @@ function normalize(d){
   s.settings = Object.assign(defaultState().settings, (d && d.settings) || {});
   ['rooms','strains','recipes','logs','todos'].forEach(k => { if(!Array.isArray(s[k])) s[k] = []; });
   if(!Array.isArray(s.widgets) || !s.widgets.length) s.widgets = defaultWidgets();
-  s.rooms.forEach(r => { r.plantings = r.plantings || []; r.trays = r.trays || []; r.runs = r.runs || []; r.targets = r.targets || {}; });
+  s.rooms.forEach(r => { r.plantings = r.plantings || []; r.trays = r.trays || []; r.vtrays = r.vtrays || []; r.runs = r.runs || []; r.targets = r.targets || {}; });
   return s;
 }
 let S = load();
@@ -431,7 +473,65 @@ function dayCounter(r){
   if(r.stageDate){ const d = daysBetween(r.stageDate, today()) + 1; return `${r.stage} day ${Math.max(1,d)}`; }
   return r.stage;
 }
+const isVeg = r => r && r.kind === 'veg';
+const vtray = (r, id) => (r.vtrays || []).find(t => t.id === id);
+const ageDays = p => p.cloneDate ? daysBetween(p.cloneDate, today()) : null;
+function vegTotals(r){
+  const live = r.plantings.filter(p => !p.mother), moms = r.plantings.filter(p => p.mother);
+  return {plants: live.reduce((a,p) => a + (p.count||0), 0), mothers: moms.reduce((a,p) => a + (p.count||0), 0), batches: live.length,
+    oldest: live.map(ageDays).filter(x => x != null).sort((a,b) => b-a)[0]};
+}
+function openSpots(r){
+  if(!r.trays.length) return null;
+  const total = r.trays.reduce((a,t) => a + t.rows*t.cols, 0), used = r.trays.reduce((a,t) => a + Object.keys(t.cells || {}).length, 0);
+  return total - used;
+}
+/* Yield: wet weight at chop, trimmed weight = final yield */
+function runHarvestLogs(r){ return S.logs.filter(l => l.roomId === r.id && l.type === 'harvest' && !l.data.closed).sort((a,b) => a.date.localeCompare(b.date)); }
+function yieldOf(logs){
+  const sum = k => { const v = logs.map(l => l.data[k]).filter(x => x != null); return v.length ? v.reduce((a,b) => a+b, 0) : null; };
+  return {wet:sum('wet'), trim:sum('dry'), pending:logs.filter(l => l.data.wet != null && l.data.dry == null)};
+}
+function ratioText(wet, trim){
+  if(!wet || !trim) return '';
+  return `${round(trim/wet*100, 1)}% of wet · ${round(wet/trim, 1)} : 1`;
+}
+function yieldStats(y, plants){
+  return `<div class="stats">
+    <div class="stat"><div class="k">Wet weight</div><div class="v">${show('w', y.wet)}</div></div>
+    <div class="stat"><div class="k">Trimmed · final</div><div class="v" style="color:var(--gold)">${show('w', y.trim)}</div></div>
+    <div class="stat"><div class="k">Trimmed vs wet</div><div class="v sm">${y.wet && y.trim ? round(y.trim/y.wet*100, 1) + '%' : '—'}${y.wet && y.trim ? `<span class="muted small" style="font-family:var(--sans)"> · ${round(y.wet/y.trim, 1)}:1</span>` : ''}</div></div>
+    <div class="stat"><div class="k">Trimmed per plant</div><div class="v sm">${y.trim != null && plants ? show('w', y.trim / plants) : '—'}</div></div>
+  </div>`;
+}
+function logStrain(r, l){ if(l.data.strainId) return l.data.strainId; const p = l.plantingId ? planting(r, l.plantingId) : null; return p ? p.strainId : null; }
+function logCount(r, l){ if(l.data.count != null) return l.data.count; const p = l.plantingId ? planting(r, l.plantingId) : null; return p ? p.count : null; }
+function yieldTable(r, logs, plantsTotal){
+  if(!logs.length) return '';
+  const pct = (w,t) => w && t ? round(t/w*100, 1) + '%' : '—';
+  let h = `<div class="ytable"><div class="h n">Strain</div><div class="h">Wet</div><div class="h">Trimmed</div><div class="h">%</div>`;
+  logs.forEach(l => {
+    const sid = logStrain(r, l), n = logCount(r, l), d = l.data;
+    const name = l.plantingId || d.strainId ? `<span class="dot" style="background:${strainColor(sid)};margin-right:7px"></span>${esc(strainName(sid))}` : 'Whole room';
+    h += `<div class="n"><b style="font-weight:600">${name}</b><div class="muted small">${n ? `× ${n}` : ''}${d.dry != null && n ? ` · ${show('w', d.dry / n)}/plant` : ''}</div></div>
+      <div>${show('w', d.wet)}</div><div class="${d.dry != null ? 'gold' : 'miss'}">${d.dry != null ? show('w', d.dry) : 'not yet'}</div><div>${pct(d.wet, d.dry)}</div>`;
+  });
+  if(logs.length > 1){
+    const y = yieldOf(logs);
+    h += `<div class="n t">Room total<div class="muted small" style="font-weight:400">${plantsTotal ? `× ${plantsTotal}` : ''}${y.trim != null && plantsTotal ? ` · ${show('w', y.trim / plantsTotal)}/plant` : ''}</div></div><div class="t">${show('w', y.wet)}</div><div class="t gold">${show('w', y.trim)}</div><div class="t">${pct(y.wet, y.trim)}</div>`;
+  }
+  return h + `</div>`;
+}
+function harvestRows(r, logs){
+  return `<div class="list" style="margin-top:12px">${logs.map(l => {
+    const p = l.plantingId ? planting(r, l.plantingId) : null;
+    const who = p ? esc(strainName(p.strainId)) : 'Whole room';
+    return `<div class="row"><div class="grow"><b style="font-weight:600">${who}</b><div class="muted small">${fmtDate(l.date.slice(0,10))} · wet ${show('w', l.data.wet)}${l.data.dry != null ? ` · trimmed ${show('w', l.data.dry)}` : ''}${l.data.wet && l.data.dry ? ` · ${round(l.data.dry/l.data.wet*100,1)}%` : ''}</div></div>
+      ${l.data.dry == null ? `<button class="btn sm primary" data-act="editLog" data-id="${l.id}">${I('plus')} Trimmed weight</button>` : `<button class="btn sm" data-act="editLog" data-id="${l.id}" aria-label="Edit" style="padding:0 9px">${I('edit')}</button>`}</div>`;
+  }).join('')}</div>`;
+}
 function dayHead(r){
+  if(isVeg(r)){ const v = vegTotals(r); return `${v.plants} plant${v.plants === 1 ? '' : 's'} in veg`; }
   if(r.stage === 'Empty') return 'Resting';
   if((r.stage === 'Flower' || r.stage === 'Flush') && r.flipDate){ const d = daysBetween(r.flipDate, today()) + 1; return d < 1 ? `Flips ${relDays(r.flipDate)}` : `Day ${d} of flower`; }
   if(r.stageDate){ const d = daysBetween(r.stageDate, today()) + 1; return `Day ${Math.max(1,d)} of ${r.stage.toLowerCase()}`; }
@@ -439,6 +539,13 @@ function dayHead(r){
 }
 function daySub(r){
   const parts = [];
+  if(isVeg(r)){
+    const v = vegTotals(r);
+    parts.push(`${v.batches} batch${v.batches === 1 ? '' : 'es'}`);
+    if(v.mothers) parts.push(`${v.mothers} mother${v.mothers === 1 ? '' : 's'}`);
+    if(r.light && r.light !== 'Off') parts.push(`Lights ${r.light}`);
+    return parts.join(' · ');
+  }
   if((r.stage === 'Flower' || r.stage === 'Flush') && r.flipDate){ const d = daysBetween(r.flipDate, today()) + 1; if(d >= 1) parts.push(`Week ${Math.ceil(d/7)}`); if(r.stage === 'Flush') parts.push('Flushing'); }
   if(r.light && r.light !== 'Off') parts.push(`Lights ${r.light}`);
   const h = nextHarvest(r); if(h){ const n = daysBetween(today(), h); parts.push(n >= 0 ? `${n} days to harvest` : 'Harvest due'); }
@@ -501,6 +608,8 @@ function computeAlerts(){
       if(n <= 7) out.push({lvl: n < 0 ? 'warn' : 'info', ico:I('shears'), text:`${esc(r.name)}: ${esc(strainName(p.strainId))} harvest ${relDays(h)}`, act:'room', id:r.id});
     });
   });
+  const pendTxt = (r, ls) => `${esc(r.name)}: add trimmed weight${ls.length > 1 ? `s for ${ls.length} strains` : ls[0].plantingId || ls[0].data.strainId ? ` for ${esc(strainName(logStrain(r, ls[0])))}` : ''}`;
+  S.rooms.forEach(r => { const pd = yieldOf(runHarvestLogs(r)).pending; if(pd.length) out.push({lvl:'info', ico:I('shears'), text:pendTxt(r, pd), act:'weigh', room:r.id}); });
   const lb = S.settings.lastBackup;
   const hasData = S.logs.length > 3 || S.rooms.length;
   if(hasData && (!lb || daysBetween(lb.slice(0,10), today()) >= 7)){
@@ -633,9 +742,21 @@ function widgetHTML(w){
   return `<div class="card"><h2>${esc(W.label)}</h2>${body}</div>`;
 }
 function alertHTML(a){
-  return `<div class="alert ${a.lvl}" ${a.act ? `data-act="${a.act}" data-view="${a.view || ''}" data-id="${a.id || ''}" style="cursor:pointer"` : ''}><span class="ai">${a.ico}</span><span class="grow">${a.text}</span></div>`;
+  return `<div class="alert ${a.lvl}" ${a.act ? `data-act="${a.act}" data-view="${a.view || ''}" data-id="${a.id || ''}" data-room="${a.room || ''}" data-run="${a.run || ''}" style="cursor:pointer"` : ''}><span class="ai">${a.ico}</span><span class="grow">${a.text}</span></div>`;
+}
+function vegCard(r){
+  const lw = lastLog(r.id, ['water','feed']);
+  const by = {};
+  r.plantings.filter(p => !p.mother).forEach(p => { const b = by[p.strainId] = by[p.strainId] || {n:0, old:null}; b.n += p.count || 0; const a = ageDays(p); if(a != null && (b.old == null || a > b.old)) b.old = a; });
+  return `<div class="roomcard" data-act="room" data-id="${r.id}">
+    <div class="row"><h3 class="grow">${esc(r.name)}</h3><span class="pill stage-Veg">Veg &amp; clones</span></div>
+    <div class="daybig" style="margin:10px 0 2px">${esc(dayHead(r))}</div><div class="daysub">${esc(daySub(r))}</div><div class="rule"></div>
+    ${Object.keys(by).map(sid => `<div class="strainline"><span class="dot" style="background:${strainColor(sid)}"></span><span class="grow">${esc(strainName(sid))} <span class="muted small">× ${by[sid].n}</span></span><span class="small muted">${by[sid].old != null ? `oldest ${by[sid].old}d` : ''}</span></div>`).join('') || '<div class="muted small">No clones added yet</div>'}
+    <div class="muted small" style="margin-top:8px">${lw ? `Watered ${relDays(lw.date.slice(0,10))}` : ''}</div>
+  </div>`;
 }
 function roomCard(r){
+  if(isVeg(r)) return vegCard(r);
   const h = nextHarvest(r);
   const lw = lastLog(r.id, ['water','feed']);
   return `<div class="roomcard" data-act="room" data-id="${r.id}">
@@ -678,14 +799,64 @@ function viewRoom(){
   const r = room(nav.id); if(!r){ nav = {view:'rooms'}; return viewRooms(); }
   const tab = nav.tab || 'overview';
   header(r.name, {back:true, right:`<button class="iconbtn" data-act="roomForm" data-id="${r.id}">${I('edit')} Edit</button>`});
-  const tabs = {overview:'Overview', layout:'Layout', logs:'Logs', trends:'Trends', runs:'Past runs'};
+  const tabs = isVeg(r) ? {overview:'Overview', layout:'Trays', logs:'Logs', trends:'Trends'} : {overview:'Overview', layout:'Layout', logs:'Logs', trends:'Trends', runs:'Past runs'};
   let html = `<div class="segs subtabs">${Object.keys(tabs).map(k => `<button class="${k === tab ? 'on' : ''}" data-act="rtab" data-tab="${k}">${tabs[k]}</button>`).join('')}</div>`;
-  if(tab === 'overview') html += roomOverview(r);
-  if(tab === 'layout') html += roomLayout(r);
+  if(tab === 'overview') html += isVeg(r) ? vegOverview(r) : roomOverview(r);
+  if(tab === 'layout') html += isVeg(r) ? vegTrays(r) : roomLayout(r);
   if(tab === 'logs') html += roomLogsView(r);
   if(tab === 'trends') html += roomTrends(r);
   if(tab === 'runs') html += roomRuns(r);
   return html;
+}
+function roomCommonCards(r){
+  const T = r.targets || {};
+  const tr = (a,b,u) => a == null && b == null ? '—' : `${a ?? '…'}–${b ?? '…'}${u}`;
+  const tasks = S.todos.filter(t => t.roomId === r.id && !t.done).sort((a,b) => (todoDue(a)||'9').localeCompare(todoDue(b)||'9')).slice(0,5);
+  return `  <div class="card"><h2>Targets<span class="sp"></span><button class="btn sm" data-act="roomForm" data-id="${r.id}">Edit</button></h2>
+    <div class="stats">
+      <div class="stat"><div class="k">Temp</div><div class="v sm">${tr(inVal('t',T.tempMin)||null, inVal('t',T.tempMax)||null, U.t.label())}</div></div>
+      <div class="stat"><div class="k">Humidity</div><div class="v sm">${tr(T.rhMin, T.rhMax, '%')}</div></div>
+      <div class="stat"><div class="k">pH</div><div class="v sm">${tr(T.phMin, T.phMax, '')}</div></div>
+      <div class="stat"><div class="k">${U.n.label()}</div><div class="v sm">${tr(T.ecMin != null ? inVal('n',T.ecMin) : null, T.ecMax != null ? inVal('n',T.ecMax) : null, '')}</div></div>
+    </div>
+  </div>
+  <div class="card"><h2>To-dos for this room<span class="sp"></span><button class="btn sm" data-act="todoForm" data-room="${r.id}">${I('plus')} Add</button></h2>
+    ${tasks.length ? `<div class="list">${tasks.map(todoHTML).join('')}</div>` : '<p class="muted small">No open to-dos.</p>'}</div>
+  <div class="card"><h2>Recent activity</h2>${logListHTML(roomLogs(r.id).slice(0,5)) || '<p class="muted small">Nothing logged yet.</p>'}
+    <div class="btns" style="margin-top:10px"><button class="btn sm" data-act="log" data-room="${r.id}">${I('plus')} Log entry</button><button class="btn sm" data-act="rtab" data-tab="logs">All logs</button></div></div>
+  ${r.notes ? `<div class="card"><h2>Notes</h2><div style="white-space:pre-wrap">${esc(r.notes)}</div></div>` : ''}
+`;
+}
+function batchLine(r, p, opts){
+  opts = opts || {};
+  const a = ageDays(p), t = vtray(r, p.trayId);
+  const bits = [opts.noTray ? '' : (t ? esc(t.name) : (p.mother ? '' : 'No tray')), p.cloneDate ? `${p.mother ? 'added' : 'cloned'} ${fmtDate(p.cloneDate)}` : '', a != null && !p.mother ? `${a} day${a === 1 ? '' : 's'} old` : ''].filter(Boolean);
+  return `<div class="row" data-act="cloneForm" data-room="${r.id}" data-id="${p.id}" style="cursor:pointer">
+    <span class="dot" style="background:${strainColor(p.strainId)};width:12px;height:12px"></span>
+    <div class="grow"><b style="font-weight:600">${esc(strainName(p.strainId))}</b> <span class="muted">× ${p.count || 0}</span><div class="muted small">${bits.join(' · ')}</div></div>
+    <span class="chev">${I('chevron')}</span></div>`;
+}
+function vegOverview(r){
+  const v = vegTotals(r);
+  const live = r.plantings.filter(p => !p.mother).sort((a,b) => (a.cloneDate||'9').localeCompare(b.cloneDate||'9'));
+  const moms = r.plantings.filter(p => p.mother);
+  const flowerRooms = S.rooms.filter(x => !isVeg(x));
+  return `<div class="card">
+    <div class="row"><span class="pill stage-Veg">Veg &amp; clones</span><span class="grow"></span></div>
+    <div class="daybig" style="font-size:32px;margin:14px 0 2px">${esc(dayHead(r))}</div><div class="daysub" style="margin-bottom:16px">${esc(daySub(r))}</div>
+    <div class="stats">
+      <div class="stat"><div class="k">Batches</div><div class="v sm">${v.batches}</div></div>
+      <div class="stat"><div class="k">Mothers</div><div class="v sm">${v.mothers}</div></div>
+      <div class="stat"><div class="k">Trays</div><div class="v sm">${r.vtrays.length}</div></div>
+      <div class="stat"><div class="k">Oldest batch</div><div class="v sm">${v.oldest != null ? v.oldest + ' days' : '—'}</div></div>
+    </div>
+    ${v.plants ? `<div style="margin-top:16px"><button class="btn primary block" data-act="moveForm" data-from="${r.id}">${I('upload')} Move plants to a flower room</button>${flowerRooms.length ? '' : '<p class="hint" style="margin:8px 0 0">Add a flower room first.</p>'}</div>` : ''}
+  </div>
+  <div class="card"><h2>Clone batches<span class="sp"></span><button class="btn sm" data-act="cloneForm" data-room="${r.id}">${I('plus')} Add clones</button></h2>
+    ${live.length ? `<div class="list">${live.map(p => batchLine(r,p)).join('')}</div>` : `<p class="muted small">No clones yet. Add a batch each time you take cuts: strain, how many, and which tray they’re in.</p>`}</div>
+  <div class="card"><h2>Mothers<span class="sp"></span><button class="btn sm" data-act="cloneForm" data-room="${r.id}" data-mother="1">${I('plus')} Add mother</button></h2>
+    ${moms.length ? `<div class="list">${moms.map(p => batchLine(r,p)).join('')}</div>` : `<p class="muted small">Mothers are kept separate and never offered when moving plants.</p>`}</div>
+  ${roomCommonCards(r)}`;
 }
 function roomOverview(r){
   const T = r.targets || {};
@@ -704,32 +875,48 @@ function roomOverview(r){
       <div class="stat"><div class="k">Lights</div><div class="v sm">${esc(r.light || '—')}</div></div>
     </div>
   </div>
-  <div class="card"><h2>Strains in this room<span class="sp"></span><button class="btn sm" data-act="plantForm" data-room="${r.id}">${I('plus')} Add</button></h2>
+  <div class="card"><h2>Strains<span class="sp"></span>${S.rooms.some(isVeg) ? `<button class="btn sm" data-act="moveForm" data-to="${r.id}">${I('download')} From veg</button>` : ''}<button class="btn sm" data-act="plantForm" data-room="${r.id}">${I('plus')} Add</button></h2>
     ${r.plantings.length ? `<div class="list">${r.plantings.map(p => {
       const h = plantingHarvest(r,p);
       return `<div class="row" data-act="plantForm" data-room="${r.id}" data-id="${p.id}" style="cursor:pointer">
         <span class="dot" style="background:${strainColor(p.strainId)};width:12px;height:12px"></span>
         <div class="grow"><b style="font-weight:600">${esc(strainName(p.strainId))}</b> <span class="muted">× ${p.count || 0}</span>
-        <div class="muted small">${p.harvested ? `Harvested ${fmtDate(p.harvested)}` : `${p.flowerWeeks ? p.flowerWeeks + ' wk flower' : 'Flower time not set'}${h ? ' · ready ' + fmtDate(h) : ''}`}</div></div>
+        <div class="muted small">${p.harvested ? `Harvested ${fmtDate(p.harvested)}` : `${p.flowerWeeks ? p.flowerWeeks + ' wk flower' : 'Flower time not set'}${h ? ' · ready ' + fmtDate(h) : ''}`}${p.cloneDate ? ` · cloned ${fmtDate(p.cloneDate)}` : ''}</div></div>
         ${h ? `<span class="countdown">${daysBetween(today(),h) >= 0 ? daysBetween(today(),h) + 'd' : 'due'}</span>` : p.harvested ? '<span class="pill">Done</span>' : ''}
-        ${!p.harvested ? `<button class="btn sm" data-act="log" data-type="harvest" data-room="${r.id}" data-plant="${p.id}" aria-label="Log harvest" style="padding:0 9px">${I('shears')}</button>` : ''}
+        ${!p.harvested ? `<button class="btn sm" data-act="weigh" data-room="${r.id}" aria-label="Weigh harvest" style="padding:0 9px">${I('shears')}</button>` : ''}
       </div>`;
-    }).join('')}</div>` : `<p class="muted small">No strains yet. Add the strains growing in this room.</p>`}
+    }).join('')}</div>` : (S.rooms.some(isVeg) ? `<p class="muted small" style="margin-top:0">This room is empty. Fill it with plants from the veg room, or add strains by hand.</p><button class="btn primary block" data-act="moveForm" data-to="${r.id}">${I('download')} Fill from veg room</button>` : `<p class="muted small">No strains yet. Add the strains growing in this room.</p>`)}
   </div>
-  <div class="card"><h2>Targets<span class="sp"></span><button class="btn sm" data-act="roomForm" data-id="${r.id}">Edit</button></h2>
-    <div class="stats">
-      <div class="stat"><div class="k">Temp</div><div class="v sm">${tr(inVal('t',T.tempMin)||null, inVal('t',T.tempMax)||null, U.t.label())}</div></div>
-      <div class="stat"><div class="k">Humidity</div><div class="v sm">${tr(T.rhMin, T.rhMax, '%')}</div></div>
-      <div class="stat"><div class="k">pH</div><div class="v sm">${tr(T.phMin, T.phMax, '')}</div></div>
-      <div class="stat"><div class="k">${U.n.label()}</div><div class="v sm">${tr(T.ecMin != null ? inVal('n',T.ecMin) : null, T.ecMax != null ? inVal('n',T.ecMax) : null, '')}</div></div>
-    </div>
-  </div>
-  <div class="card"><h2>To-dos for this room<span class="sp"></span><button class="btn sm" data-act="todoForm" data-room="${r.id}">${I('plus')} Add</button></h2>
-    ${tasks.length ? `<div class="list">${tasks.map(todoHTML).join('')}</div>` : '<p class="muted small">No open to-dos.</p>'}</div>
-  <div class="card"><h2>Recent activity</h2>${logListHTML(roomLogs(r.id).slice(0,5)) || '<p class="muted small">Nothing logged yet.</p>'}
-    <div class="btns" style="margin-top:10px"><button class="btn sm" data-act="log" data-room="${r.id}">${I('plus')} Log entry</button><button class="btn sm" data-act="rtab" data-tab="logs">All logs</button></div></div>
-  ${r.notes ? `<div class="card"><h2>Notes</h2><div style="white-space:pre-wrap">${esc(r.notes)}</div></div>` : ''}
-  ${r.plantings.length ? `<div class="card"><h2>End of run</h2><p class="muted small" style="margin-top:0">When everything is harvested and done, finish the run. Yields are saved to Past runs and the strain library, and the room is cleared for the next run. Logs are kept.</p><button class="btn" data-act="finishRun" data-id="${r.id}">Finish run & reset room</button></div>` : ''}`;
+  ${(() => {
+    const logs = runHarvestLogs(r);
+    if(!logs.length && !['Flush','Dry','Cure'].includes(r.stage) && !r.plantings.some(p => p.harvested)) return '';
+    const y = yieldOf(logs), plants = r.plantings.reduce((a,p) => a + (p.count||0), 0);
+    return `<div class="card"><h2>Yield<span class="sp"></span><button class="btn sm ${y.pending.length ? 'primary' : ''}" data-act="weigh" data-room="${r.id}">${I('shears')} ${y.pending.length ? 'Add trimmed' : logs.length ? 'Edit weights' : 'Weigh'}</button></h2>
+      ${logs.length ? yieldStats(y, plants) + yieldTable(r, logs, plants) : `<p class="muted small" style="margin:0">At chop, tap Weigh and enter each strain’s wet weight. Come back to the same screen to add trimmed weights when trimming is done.</p>`}</div>`;
+  })()}
+  ${roomCommonCards(r)}
+  ${r.plantings.length ? `<div class="card"><h2>End of run</h2><p class="muted small" style="margin-top:0">When everything is harvested and done, finish the run. Wet and trimmed weights are saved to Past runs, and the room is cleared for the next run. Logs are kept.</p><button class="btn" data-act="finishRun" data-id="${r.id}">Finish run & reset room</button></div>` : ''}`;
+}
+
+/* Veg trays */
+function vegTrays(r){
+  const live = r.plantings.filter(p => !p.mother);
+  const loose = live.filter(p => !vtray(r, p.trayId));
+  const moms = r.plantings.filter(p => p.mother);
+  let html = `<div class="card"><h2>Trays<span class="sp"></span><button class="btn sm" data-act="vtrayForm" data-room="${r.id}">${I('plus')} Tray</button></h2>`;
+  if(!r.vtrays.length) html += `<p class="muted small" style="margin-top:0">Veg trays don’t need a grid. Add each tray, dome or table by name, with how many plants it holds if you like. Then add clone batches to it.</p>`;
+  html += r.vtrays.map(t => {
+    const inT = live.filter(p => p.trayId === t.id), n = inT.reduce((a,p) => a + (p.count||0), 0);
+    return `<div class="vtray"><div class="vh"><h3>${esc(t.name)}</h3><span class="muted small">${t.capacity ? `${n} of ${t.capacity}` : `${n} plant${n === 1 ? '' : 's'}`}</span>
+      <button class="iconbtn" data-act="vtrayForm" data-room="${r.id}" data-id="${t.id}" aria-label="Edit ${esc(t.name)}" style="padding:0 9px;height:32px">${I('edit')}</button></div>
+      ${t.capacity ? `<div class="cap"><i style="width:${Math.min(100, n / t.capacity * 100)}%"></i></div>` : ''}
+      ${inT.length ? `<div class="list">${inT.map(p => batchLine(r, p, {noTray:true})).join('')}</div>` : '<p class="muted small" style="margin:4px 0">Empty</p>'}
+      <button class="btn sm" style="margin-top:8px" data-act="cloneForm" data-room="${r.id}" data-tray="${t.id}">${I('plus')} Add clones here</button></div>`;
+  }).join('');
+  html += `</div>`;
+  if(loose.length) html += `<div class="card"><h2>Not in a tray</h2><div class="list">${loose.map(p => batchLine(r, p, {noTray:true})).join('')}</div></div>`;
+  html += `<div class="card"><h2>Mothers<span class="sp"></span><button class="btn sm" data-act="cloneForm" data-room="${r.id}" data-mother="1">${I('plus')} Add mother</button></h2>${moms.length ? `<div class="list">${moms.map(p => batchLine(r, p)).join('')}</div>` : '<p class="muted small">No mothers added.</p>'}</div>`;
+  return html;
 }
 
 /* Layout / trays */
@@ -754,7 +941,7 @@ function roomLayout(r){
   if(paintSel !== '' && !active.find(p => p.id === paintSel)) paintSel = active[0] ? active[0].id : '';
   if(!r.trays.length){
     return `<div class="card empty"><div class="big">${I('rooms')}</div><h3>Set up the room layout</h3>
-      <p style="max-width:320px;margin:8px auto 18px">Enter how many trays are in the room, how they’re arranged, and how many plant spots each tray has. Then place each strain where it sits.</p>
+      <p style="max-width:320px;margin:8px auto 18px">Two quick questions: how the trays are laid out, and how many plants fit in each one. Then place each strain where it sits.</p>
       <button class="btn primary" data-act="layoutForm" data-room="${r.id}">${I('sliders')} Set up layout</button></div>`;
   }
   const L = ensureLayout(r);
@@ -765,8 +952,8 @@ function roomLayout(r){
   const maxCols = Math.max(...r.trays.map(t => t.cols));
   const cs = cellSize(L, maxCols);
   let html = `<div class="card"><h2>Room layout<span class="sp"></span><button class="btn sm" data-act="layoutForm" data-room="${r.id}">${I('sliders')} Change</button></h2>
-    <div class="layoutsum">${r.trays.length} tray${r.trays.length === 1 ? '' : 's'}, ${L.rows} × ${L.cols}</div>
-    <div class="muted small" style="margin-bottom:14px">${sameSize ? `${r.trays[0].rows} × ${r.trays[0].cols} spots per tray · ` : ''}${spots} spots in all · ${Object.values(placed).reduce((a,b) => a+b, 0)} filled</div>`;
+    <div class="layoutsum">${r.trays.length} tray${r.trays.length === 1 ? '' : 's'} · ${L.cols} across × ${L.rows} down</div>
+    <div class="muted small" style="margin-bottom:14px">${sameSize ? `${r.trays[0].cols} across × ${r.trays[0].rows} down per tray · ` : ''}${spots} spots · ${Object.values(placed).reduce((a,b) => a+b, 0)} filled</div>`;
   html += active.length ? `<div class="paint">${active.map(p => `<button class="${paintSel === p.id ? 'on' : ''}" data-act="paint" data-id="${p.id}"><span class="dot" style="background:${strainColor(p.strainId)}"></span>${esc(strainName(p.strainId))}</button>`).join('')}
     <button class="${paintSel === '' ? 'on' : ''}" data-act="paint" data-id="">${I('erase')} Eraser</button></div>
     <div class="muted small" style="margin-bottom:12px">Pick a strain, then tap spots to place it. Tap a filled spot again to clear it.</div>`
@@ -825,7 +1012,8 @@ function logSummary(l){
   }
   if(l.type === 'topdress'){ if(d.product) parts.push(esc(d.product)); if(d.amount) parts.push(esc(d.amount)); }
   if(l.type === 'ipm'){ if(d.product) parts.push(esc(d.product)); if(d.method) parts.push(esc(d.method)); if(d.phi) parts.push(`${d.phi}-day safe interval`); }
-  if(l.type === 'harvest'){ if(d.wet != null) parts.push('Wet ' + show('w', d.wet)); if(d.dry != null) parts.push('Dry ' + show('w', d.dry)); }
+  if(l.type === 'move' && d.text) parts.push(esc(d.text));
+  if(l.type === 'harvest'){ if(!l.plantingId) parts.push('Whole room'); if(d.wet != null) parts.push('Wet ' + show('w', d.wet)); parts.push(d.dry != null ? 'Trimmed ' + show('w', d.dry) : 'Trimmed weight not added yet'); if(d.wet && d.dry) parts.push(round(d.dry/d.wet*100,1) + '% of wet'); }
   return parts.join(' · ');
 }
 function logListHTML(logs){
@@ -833,7 +1021,7 @@ function logListHTML(logs){
   return `<div class="list">${logs.map(l => {
     const r = room(l.roomId); const p = l.plantingId ? planting(r, l.plantingId) : null;
     const sum = logSummary(l);
-    return `<div data-act="editLog" data-id="${l.id}" style="cursor:pointer">
+    return `<div ${LOG_TYPES[l.type].auto ? '' : `data-act="editLog" data-id="${l.id}" style="cursor:pointer"`}>
       <div class="loghead">${I(LOG_TYPES[l.type].ico)}<b style="font-weight:600">${LOG_TYPES[l.type].label}</b>${p ? `<span class="muted small">· ${esc(strainName(p.strainId))}</span>` : ''}<span class="grow"></span><span class="muted small">${fmtDateTime(l.date)}</span></div>
       ${sum ? `<div class="logvals">${sum}</div>` : ''}${l.data.notes ? `<div class="lognote">${esc(l.data.notes)}</div>` : ''}
     </div>`;
@@ -843,10 +1031,18 @@ function logListHTML(logs){
 /* Runs */
 function roomRuns(r){
   if(!r.runs.length) return `<div class="card"><p class="muted">No finished runs yet. When a run is done, use <b>Finish run</b> on the Overview tab to save it here.</p></div>`;
-  return r.runs.slice().reverse().map(run => `<div class="card"><h3>${fmtDate(run.startDate || run.flipDate, true)} → ${fmtDate(run.endDate, true)}</h3>
-    <div class="muted small" style="margin-bottom:8px">${run.flipDate ? 'Flipped ' + fmtDate(run.flipDate, true) : ''}</div>
-    <div class="list">${run.plantings.map(p => `<div class="strainline"><span class="dot" style="background:${strainColor(p.strainId)}"></span><span class="grow"><b>${esc(strainName(p.strainId))}</b> × ${p.count || 0}<div class="muted small">${p.harvested ? 'Harvested ' + fmtDate(p.harvested) : 'Not harvested'}</div></span>
-      <span class="small" style="text-align:right">${p.dry != null ? 'Dry ' + show('w', p.dry) : p.wet != null ? 'Wet ' + show('w', p.wet) : '—'}${p.dry != null && p.count ? `<div class="muted">${show('w', p.dry / p.count)}/plant</div>` : ''}</span></div>`).join('')}</div></div>`).join('');
+  return r.runs.slice().reverse().map(run => {
+    const logs = (run.harvestLogIds || []).map(id => S.logs.find(l => l.id === id)).filter(Boolean);
+    const plants = run.plants || run.plantings.reduce((a,p) => a + (p.count||0), 0);
+    const y = logs.length ? yieldOf(logs) : {wet:run.plantings.reduce((a,p) => p.wet != null ? (a||0) + p.wet : a, null), trim:run.plantings.reduce((a,p) => p.dry != null ? (a||0) + p.dry : a, null)};
+    return `<div class="card"><h3>${fmtDate(run.startDate || run.flipDate, true)} → ${fmtDate(run.endDate, true)}</h3>
+    <div class="muted small" style="margin-bottom:12px">${run.flipDate ? 'Flipped ' + fmtDate(run.flipDate, true) + ' · ' : ''}${plants} plants</div>
+    ${yieldStats(y, plants)}${logs.length ? yieldTable(r, logs, plants) : ''}
+    <button class="btn sm ${logs.length ? '' : 'primary'}" style="margin-top:12px" data-act="weigh" data-room="${r.id}" data-run="${run.id}">${I(logs.length ? 'edit' : 'shears')} ${!logs.length ? 'Add weights' : yieldOf(logs).pending.length ? 'Add trimmed weights' : 'Edit weights'}</button>
+    <div class="rule"></div>
+    <div class="list">${run.plantings.map(p => `<div class="strainline"><span class="dot" style="background:${strainColor(p.strainId)}"></span><span class="grow"><b>${esc(strainName(p.strainId))}</b> × ${p.count || 0}<div class="muted small">${p.harvested ? 'Harvested ' + fmtDate(p.harvested) : 'Not harvested'}${p.cloneDate && p.harvested ? ` · ${daysBetween(p.cloneDate, p.harvested)} days clone to harvest` : ''}</div></span>
+      ${logs.length ? '' : `<span class="small" style="text-align:right">${p.dry != null ? 'Trimmed ' + show('w', p.dry) : p.wet != null ? 'Wet ' + show('w', p.wet) : ''}${p.dry != null && p.count ? `<div class="muted">${show('w', p.dry / p.count)}/plant</div>` : ''}</span>`}</div>`).join('')}</div></div>`;
+  }).join('');
 }
 
 /* ============ Charts ============ */
@@ -1030,7 +1226,7 @@ function viewStrains(){
     const where = S.rooms.filter(r => r.plantings.some(p => p.strainId === s.id && !p.harvested)).map(r => r.name);
     return `<div class="row" data-act="strainForm" data-id="${s.id}" style="cursor:pointer"><span class="dot" style="background:${strainColor(s.id)};width:12px;height:12px"></span>
       <div class="grow"><b style="font-family:var(--serif);font-weight:500;font-size:17px">${esc(s.name)}</b> <span class="muted small">${esc(s.type || '')}</span>
-      <div class="muted small">${[s.flowerWeeks ? s.flowerWeeks + ' wk flower' : '', s.feeder ? s.feeder + ' feeder' : '', st.runs ? `${st.runs} run${st.runs > 1 ? 's' : ''} · avg ${show('w', st.perPlant)}/plant dry` : '', where.length ? 'In ' + where.map(esc).join(', ') : ''].filter(Boolean).join(' · ')}</div></div><span class="chev">${I('chevron')}</span></div>`;
+      <div class="muted small">${[s.flowerWeeks ? s.flowerWeeks + ' wk flower' : '', s.feeder ? s.feeder + ' feeder' : '', st.runs ? `${st.runs} run${st.runs > 1 ? 's' : ''} · avg ${show('w', st.perPlant)} trimmed/plant` : '', where.length ? 'In ' + where.map(esc).join(', ') : ''].filter(Boolean).join(' · ')}</div></div><span class="chev">${I('chevron')}</span></div>`;
   }).join('')}</div></div>`;
 }
 function viewRecipes(){
@@ -1083,6 +1279,17 @@ function fd(){ const f = new FormData($('#mform')); const o = {}; for(const [k,v
 const field = (label, input, cls) => `<label class="field ${cls || ''}"><span>${label}</span>${input}</label>`;
 const inp = (name, val, attrs) => `<input name="${name}" value="${esc(val == null ? '' : val)}" ${attrs || ''}>`;
 const numInp = (name, val, step) => `<input name="${name}" type="number" inputmode="decimal" step="${step || 'any'}" value="${val == null ? '' : esc(val)}">`;
+const stepper = (name, val, label) => `<div class="dim"><div class="dl">${label}</div><div class="stepper"><button type="button" data-step="-1" data-for="${name}" aria-label="Fewer ${label}">−</button><input name="${name}" type="number" inputmode="numeric" min="1" value="${val}"><button type="button" data-step="1" data-for="${name}" aria-label="More ${label}">+</button></div></div>`;
+const dims = (a, av, b, bv) => `<div class="dims">${stepper(a, av, 'Across')}<span class="x">×</span>${stepper(b, bv, 'Down')}</div>`;
+function wireSteppers(onChange){
+  $('#mform').addEventListener('click', e => {
+    const b = e.target.closest('[data-step]'); if(!b) return;
+    const inp = $(`#mform [name=${b.dataset.for}]`);
+    const lo = inp.min !== '' ? +inp.min : 1;
+    inp.value = Math.max(lo, Math.min(+inp.max || 20, (Math.round(num(inp.value)) || 0) + (+b.dataset.step)));
+    if(onChange) onChange();
+  });
+}
 const sel = (name, opts, val) => `<select name="${name}">${opts.map(o => { const [v,l] = Array.isArray(o) ? o : [o,o]; return `<option value="${esc(v)}" ${String(v) === String(val) ? 'selected' : ''}>${esc(l)}</option>`; }).join('')}</select>`;
 
 /* Room form */
@@ -1093,10 +1300,11 @@ function roomForm(id){
   const lightOpts = [...LIGHTS, ['__custom','Custom…']];
   openModal(isNew ? 'New room' : 'Edit room', `
     ${field('Room name', inp('name', r ? r.name : (S.rooms.length ? `Room ${S.rooms.length + 1}` : 'Room 1'), 'required'))}
-    <div class="grid2">${field('Stage', sel('stage', STAGES, r ? r.stage : 'Veg'))}${field('Light schedule', sel('light', lightOpts, isCustom ? '__custom' : (r ? r.light : '18/6')))}</div>
+    ${field('Room type', sel('kind', [['flower','Flower room'],['veg','Veg & clone room (mothers, clones, veg)']], r ? (r.kind || 'flower') : 'flower'))}
+    <div class="grid2"><div id="stageBox">${field('Stage', sel('stage', STAGES, r ? r.stage : 'Veg'))}</div>${field('Light schedule', sel('light', lightOpts, isCustom ? '__custom' : (r ? r.light : '18/6')))}</div>
     <div id="lightCustomBox" style="display:none"><div class="grid2">${field('Hours on', numInp('lightOn', isCustom ? (r.light.split('/')[0] || '') : '', '0.5'))}${field('Hours off', numInp('lightOff', isCustom ? (r.light.split('/')[1] || '') : '', '0.5'))}</div></div>
-    <div class="grid2">${field('Run start date', inp('startDate', r ? r.startDate : today(), 'type="date"'))}${field('Flip to flower date', inp('flipDate', r ? r.flipDate : '', 'type="date"'))}</div>
-    <p class="hint">Harvest dates are worked out from the flip date plus each strain’s flowering weeks.</p>
+    <div id="datesBox"><div class="grid2">${field('Run start date', inp('startDate', r ? r.startDate : today(), 'type="date"'))}${field('Flip to flower date', inp('flipDate', r ? r.flipDate : '', 'type="date"'))}</div>
+    <p class="hint">Harvest dates are worked out from the flip date plus each strain’s flowering weeks.</p></div>
     <div class="muted small" style="font-weight:700;margin:4px 0 8px">TARGET RANGES <span style="font-weight:400">(optional — used for alerts and chart bands)</span></div>
     <div class="grid2">${field(`Temp min (${U.t.label()})`, numInp('tempMin', T.tempMin != null ? inVal('t', T.tempMin) : ''))}${field(`Temp max (${U.t.label()})`, numInp('tempMax', T.tempMax != null ? inVal('t', T.tempMax) : ''))}</div>
     <div class="grid2">${field('Humidity min (%)', numInp('rhMin', T.rhMin))}${field('Humidity max (%)', numInp('rhMax', T.rhMax))}</div>
@@ -1113,17 +1321,22 @@ function roomForm(id){
     }
     const obj = r || {id:uid(), plantings:[], trays:[], runs:[], created:new Date().toISOString()};
     if(!r || r.stage !== d.stage) obj.stageDate = today();
-    Object.assign(obj, {name:d.name, stage:d.stage, light:d.light, startDate:d.startDate || null, flipDate:d.flipDate || null, notes:d.notes});
-    if((d.stage === 'Flower') && !obj.flipDate) obj.flipDate = today();
+    Object.assign(obj, {name:d.name, kind:d.kind, stage:d.stage, light:d.light, startDate:d.startDate || null, flipDate:d.flipDate || null, notes:d.notes});
+    obj.vtrays = obj.vtrays || [];
+    if(d.kind === 'veg'){ obj.stage = 'Veg'; obj.flipDate = null; }
+    else if((d.stage === 'Flower') && !obj.flipDate) obj.flipDate = today();
     obj.targets = {tempMin:U.t.from(num(d.tempMin)), tempMax:U.t.from(num(d.tempMax)), rhMin:num(d.rhMin), rhMax:num(d.rhMax), phMin:num(d.phMin), phMax:num(d.phMax), ecMin:U.n.from(num(d.ecMin)), ecMax:U.n.from(num(d.ecMax))};
     if(!r) S.rooms.push(obj);
     save(); closeModal();
-    if(isNew){ go('room', {id:obj.id, tab:'overview'}); toast('Room added. Now add its strains.'); } else render();
+    if(isNew){ go('room', {id:obj.id, tab:'overview'}); toast(d.kind === 'veg' ? 'Veg room added. Now add trays and clones.' : 'Room added. Now add its strains.'); } else render();
   }, extra: r ? `<button type="button" class="btn danger" data-act="delRoom" data-id="${r.id}">Delete</button>` : '',
   mount:() => {
     const ls = $('#mform [name=light]'), box = $('#lightCustomBox'), on = $('#mform [name=lightOn]'), off = $('#mform [name=lightOff]');
     const upd = () => { box.style.display = ls.value === '__custom' ? 'block' : 'none'; };
     ls.addEventListener('change', upd); upd();
+    const kd = $('#mform [name=kind]');
+    const updK = () => { const v = kd.value === 'veg'; $('#stageBox').style.display = v ? 'none' : ''; $('#datesBox').style.display = v ? 'none' : ''; if(v && !isCustom && !r) ls.value = '18/6'; };
+    kd.addEventListener('change', updK); updK();
     on.addEventListener('input', () => { const v = num(on.value); if(v != null && v >= 0 && v <= 24 && !off.dataset.touched) off.value = 24 - v; });
     off.addEventListener('input', () => { off.dataset.touched = '1'; });
   }});
@@ -1175,6 +1388,136 @@ function plantForm(roomId, pid){
   }});
 }
 
+/* Veg room: clone batches, trays, moving plants */
+function cloneForm(roomId, pid, opts){
+  opts = opts || {};
+  const r = room(roomId), p = pid ? planting(r, pid) : null;
+  const mother = p ? !!p.mother : !!opts.mother;
+  const sOpts = [['','— Choose a strain —'], ...S.strains.slice().sort((a,b) => a.name.localeCompare(b.name)).map(x => [x.id, x.name]), ['__new','+ New strain…']];
+  const tOpts = [['','No tray'], ...r.vtrays.map(t => [t.id, t.name]), ['__new','+ New tray…']];
+  openModal(p ? (mother ? 'Edit mother' : 'Edit clone batch') : (mother ? 'Add mother' : 'Add clones'), `
+    ${field('Strain', sel('strainId', sOpts, p ? p.strainId : (S.strains.length ? '' : '__new')))}
+    <div id="newStrainBox" style="display:none">${field('New strain name', inp('newName', ''))}</div>
+    <div class="grid2">${field(mother ? 'How many mothers' : 'How many clones', numInp('count', p ? p.count : (mother ? 1 : ''), '1'))}${field(mother ? 'Date added' : 'Clone date', inp('cloneDate', p ? p.cloneDate : today(), 'type="date"'))}</div>
+    ${field('Tray', sel('trayId', tOpts, p ? (p.trayId || '') : (opts.tray || '')))}
+    <div id="newTrayBox" style="display:none">${field('New tray name', inp('newTray', `Tray ${r.vtrays.length + 1}`))}</div>
+    <label class="optrow" style="margin-bottom:12px"><span class="grow"><b>Mother plant</b><div class="muted small">Mothers stay in this room and are never moved.</div></span><span class="switch"><input type="checkbox" name="mother" ${mother ? 'checked' : ''}><i></i></span></label>
+    ${field('Notes', `<textarea name="notes">${esc(p ? p.notes : '')}</textarea>`)}
+  `, {onSave:() => {
+    const d = fd(); let sid = d.strainId;
+    if(sid === '__new'){ if(!d.newName) return toast('Enter the new strain’s name'); const ns = {id:uid(), name:d.newName, color:nextColor()}; S.strains.push(ns); sid = ns.id; }
+    if(!sid) return toast('Choose a strain');
+    const n = Math.round(num(d.count) || 0); if(n < 1) return toast('Enter how many');
+    let tid = d.trayId;
+    if(tid === '__new'){ const t = {id:uid(), name:d.newTray || `Tray ${r.vtrays.length + 1}`, capacity:null}; r.vtrays.push(t); tid = t.id; }
+    const obj = p || {id:uid()};
+    Object.assign(obj, {strainId:sid, count:n, cloneDate:d.cloneDate || today(), trayId:tid || null, mother:!!d.mother, notes:d.notes});
+    if(!p) r.plantings.push(obj);
+    save(); closeModal(); render(); if(!p) toast(obj.mother ? 'Mother added' : `${n} ${strainName(sid)} clones added`);
+  }, extra: p ? `<button type="button" class="btn danger" data-act="delPlant" data-room="${r.id}" data-id="${p.id}">Remove</button>` : '',
+  mount:() => {
+    const s1 = $('#mform [name=strainId]'), t1 = $('#mform [name=trayId]');
+    const upd = () => { $('#newStrainBox').style.display = s1.value === '__new' ? 'block' : 'none'; $('#newTrayBox').style.display = t1.value === '__new' ? 'block' : 'none'; };
+    s1.addEventListener('change', upd); t1.addEventListener('change', upd); upd();
+  }});
+}
+function vtrayForm(roomId, tid){
+  const r = room(roomId), t = tid ? vtray(r, tid) : null;
+  openModal(t ? 'Edit tray' : 'Add a veg tray', `
+    ${field('Name', inp('name', t ? t.name : `Tray ${r.vtrays.length + 1}`, 'required placeholder="e.g. Clone dome 1, Table 2"'))}
+    ${field('Holds how many plants? (optional)', numInp('capacity', t ? t.capacity : '', '1'))}
+    <p class="hint">Used to show how full the tray is. Leave blank if it varies.</p>
+  `, {onSave:() => {
+    const d = fd(); const obj = t || {id:uid()};
+    obj.name = d.name || 'Tray'; obj.capacity = num(d.capacity) ? Math.round(num(d.capacity)) : null;
+    if(!t) r.vtrays.push(obj);
+    save(); closeModal(); render();
+  }, extra: t ? `<button type="button" class="btn danger" data-act="delVtray" data-room="${r.id}" data-id="${t.id}">Delete tray</button>` : ''});
+}
+function moveForm(opts){
+  opts = opts || {};
+  const vegs = S.rooms.filter(isVeg), flowers = S.rooms.filter(x => !isVeg(x));
+  if(!vegs.length) return toast('Add a veg & clone room first');
+  if(!flowers.length) return toast('Add a flower room first');
+  const from = room(opts.from) && isVeg(room(opts.from)) ? room(opts.from) : vegs[0];
+  const to = room(opts.to) && !isVeg(room(opts.to)) ? room(opts.to) : flowers[0];
+  const movable = from.plantings.filter(p => !p.mother && (p.count||0) > 0);
+  const groups = [...from.vtrays.map(t => ({name:t.name, items:movable.filter(p => p.trayId === t.id)})), {name:'Not in a tray', items:movable.filter(p => !vtray(from, p.trayId))}].filter(g => g.items.length);
+  const open = openSpots(to);
+  const flowering = to.stage === 'Flower' || to.stage === 'Flush';
+  const mini = (name, max) => `<div class="stepper sm"><button type="button" data-step="-1" data-for="${name}" aria-label="Fewer">−</button><input name="${name}" type="number" inputmode="numeric" min="0" max="${max}" value="0"><button type="button" data-step="1" data-for="${name}" aria-label="More">+</button></div>`;
+  openModal('Move plants', `
+    <div class="grid2">${field('From', sel('from', vegs.map(x => [x.id, x.name]), from.id))}${field('To', sel('to', flowers.map(x => [x.id, x.name]), to.id))}</div>
+    ${movable.length ? groups.map(g => `<div class="mvgroup">${esc(g.name)}</div><div class="list">${g.items.map(p => {
+      const a = ageDays(p);
+      return `<div class="mvrow"><span class="dot" style="background:${strainColor(p.strainId)}"></span><div class="grow"><b style="font-weight:600">${esc(strainName(p.strainId))}</b><div class="muted small">${p.count} here${a != null ? ` · ${a} days old` : ''}</div></div>
+        <button type="button" class="allbtn" data-all="m_${p.id}">All</button>${mini('m_' + p.id, p.count)}</div>`;
+    }).join('')}</div>`).join('') : `<p class="muted">There are no clones in ${esc(from.name)} to move. Mothers are never moved.</p>`}
+    <div id="fwbox"></div>
+    <div style="height:8px"></div>
+    ${field('Move date', inp('date', today(), 'type="date"'))}
+    <label class="optrow"><span class="grow"><b>Flip ${esc(to.name)} to flower</b><div class="muted small">${flowering ? `Already flowering since ${fmtDate(to.flipDate)}` : 'Sets the stage to Flower, the flip date to the move date and lights to 12/12'}</div></span><span class="switch"><input type="checkbox" name="flip" ${flowering ? 'disabled' : 'checked'}><i></i></span></label>
+    <label class="optrow"><span class="grow"><b>Place them in trays for me</b><div class="muted small">${to.trays.length ? 'Fills open spots tray by tray. You can rearrange after.' : `${esc(to.name)} has no layout yet. Set one up later and place them then.`}</div></span><span class="switch"><input type="checkbox" name="place" ${to.trays.length ? 'checked' : 'disabled'}><i></i></span></label>
+    <div class="mvsum" id="mvsum"></div>
+  `, {saveLabel:'Move plants', onSave:() => {
+    const d = fd(); const date = d.date || today();
+    const picks = movable.map(p => ({p, n:Math.max(0, Math.min(p.count, Math.round(num(d['m_' + p.id]) || 0)))})).filter(x => x.n > 0);
+    if(!picks.length) return toast('Choose how many plants to move');
+    const total = picks.reduce((a,x) => a + x.n, 0);
+    if(open != null && total > open && !confirm(`${to.name} has ${open} open spots, but you’re moving ${total} plants. Move them anyway? The extra plants won’t be placed in trays.`)) return;
+    // destination batches, merged by strain
+    const byStrain = {};
+    picks.forEach(({p, n}) => { const b = byStrain[p.strainId] = byStrain[p.strainId] || {n:0, clone:null}; b.n += n; if(p.cloneDate && (!b.clone || p.cloneDate < b.clone)) b.clone = p.cloneDate; });
+    const moved = [];
+    Object.keys(byStrain).forEach(sid => { const w = num(d['fw_' + sid]); const st = strain(sid); if(w && st) st.flowerWeeks = w; });
+    Object.keys(byStrain).forEach(sid => {
+      const b = byStrain[sid];
+      let dp = to.plantings.find(x => x.strainId === sid && !x.harvested);
+      if(dp){ dp.count = (dp.count||0) + b.n; if(b.clone && (!dp.cloneDate || b.clone < dp.cloneDate)) dp.cloneDate = b.clone; if(!dp.flowerWeeks) dp.flowerWeeks = (strain(sid) || {}).flowerWeeks || null; }
+      else { dp = {id:uid(), strainId:sid, count:b.n, flowerWeeks:(strain(sid) || {}).flowerWeeks || null, cloneDate:b.clone, movedOn:date, fromRoom:from.name, notes:''}; to.plantings.push(dp); }
+      moved.push({dp, n:b.n, sid});
+    });
+    // take out of veg
+    picks.forEach(({p, n}) => { p.count -= n; });
+    from.plantings = from.plantings.filter(p => p.mother || p.count > 0);
+    // stage
+    if(d.flip && !flowering){ to.stage = 'Flower'; to.flipDate = date; to.stageDate = date; to.light = '12/12'; if(!to.startDate) to.startDate = date; }
+    else if(to.stage === 'Empty'){ to.stage = 'Veg'; to.stageDate = date; if(!to.startDate) to.startDate = date; }
+    // auto-place
+    let placedN = 0;
+    if(d.place && to.trays.length){
+      ensureLayout(to);
+      const slots = [];
+      to.trays.slice().sort((a,b) => a.pos - b.pos).forEach(t => { t.cells = t.cells || {}; for(let i = 0; i < t.rows; i++) for(let j = 0; j < t.cols; j++){ const k = i + '-' + j; if(!t.cells[k]) slots.push([t,k]); } });
+      moved.forEach(m => { for(let i = 0; i < m.n && slots.length; i++){ const [t,k] = slots.shift(); t.cells[k] = m.dp.id; placedN++; } });
+    }
+    const txt = moved.map(m => `${m.n} ${strainName(m.sid)}`).join(', ');
+    const at = date + 'T' + nowLocal().slice(11);
+    S.logs.push({id:uid(), type:'move', roomId:from.id, plantingId:null, date:at, data:{text:`Moved ${txt} to ${to.name}`, notes:''}});
+    S.logs.push({id:uid(), type:'move', roomId:to.id, plantingId:null, date:at, data:{text:`Received ${txt} from ${from.name}`, notes:''}});
+    save(); closeModal(); logFilter = 'all';
+    go('room', {id:to.id, tab: placedN ? 'layout' : 'overview'});
+    toast(`Moved ${total} plant${total === 1 ? '' : 's'} to ${to.name}${placedN ? ` · ${placedN} placed` : ''}`);
+  }, mount:() => {
+    const f = $('#mform');
+    const sum = () => {
+      let total = 0, kinds = new Set();
+      movable.forEach(p => { const n = Math.round(num(f.querySelector(`[name=m_${p.id}]`).value) || 0); if(n > 0){ total += n; kinds.add(p.strainId); } });
+      const need = [...kinds].filter(sid => !(strain(sid) || {}).flowerWeeks && !to.plantings.some(x => x.strainId === sid && !x.harvested && x.flowerWeeks));
+      const box = $('#fwbox'), keep = {};
+      box.querySelectorAll('input').forEach(i => keep[i.name] = i.value);
+      box.innerHTML = need.length ? `<div class="mvgroup">Flowering time</div><p class="hint" style="margin:0 0 10px">Needed for harvest dates. Saved to the strain library.</p>${need.map(sid => `<div class="mvrow" style="margin-bottom:8px"><span class="dot" style="background:${strainColor(sid)}"></span><span class="grow">${esc(strainName(sid))}</span><input name="fw_${sid}" type="number" inputmode="decimal" step="0.5" placeholder="weeks" value="${keep['fw_' + sid] || ''}" style="width:96px;background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:16px;text-align:center"><span class="muted small">weeks</span></div>`).join('')}` : '';
+      const over = open != null && total > open;
+      $('#mvsum').innerHTML = `<b>${total}</b> plant${total === 1 ? '' : 's'} selected${kinds.size ? ` · ${kinds.size} strain${kinds.size > 1 ? 's' : ''}` : ''}${open != null ? ` · <span style="color:${over ? 'var(--crit)' : 'var(--text2)'}">${open} open spot${open === 1 ? '' : 's'} in ${esc(to.name)}</span>` : ''}`;
+    };
+    wireSteppers(sum);
+    f.addEventListener('input', e => { if(!(e.target.name || '').startsWith('fw_')) sum(); });
+    f.addEventListener('click', e => { const b = e.target.closest('[data-all]'); if(!b) return; const i = f.querySelector(`[name=${b.dataset.all}]`); i.value = i.max; sum(); });
+    ['from','to'].forEach(n => f.querySelector(`[name=${n}]`).addEventListener('change', () => { const v = fd(); moveForm({from:v.from, to:v.to}); }));
+    sum();
+  }});
+}
+
 /* Strain library form */
 function strainForm(id){
   const s = id ? strain(id) : null;
@@ -1199,52 +1542,52 @@ function layoutForm(roomId){
   const L = has ? ensureLayout(r) : null, t0 = r.trays[0];
   const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, Math.round(num(v) || lo)));
   openModal(has ? 'Change room layout' : 'Set up room layout', `
-    ${field('How many trays are in the room?', numInp('count', has ? r.trays.length : 4, '1'))}
-    <div class="muted small" style="font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11px;margin-bottom:6px">How the trays are arranged</div>
-    <div class="grid2">${field('Rows of trays', numInp('trows', has ? L.rows : 2, '1'))}${field('Trays per row', numInp('tcols', has ? L.cols : 2, '1'))}</div>
-    <div class="muted small" style="font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11px;margin-bottom:6px">Plant spots in each tray</div>
-    <div class="grid2">${field('Rows of plants', numInp('srows', t0 ? t0.rows : 4, '1'))}${field('Plants per row', numInp('scols', t0 ? t0.cols : 4, '1'))}</div>
+    <div class="q"><div class="qt">How are the trays laid out in the room?</div>${dims('tcols', has ? L.cols : 3, 'trows', has ? L.rows : 2)}</div>
+    <div class="q"><div class="qt">How many plants fit in each tray?</div>${dims('scols', t0 ? t0.cols : 4, 'srows', t0 ? t0.rows : 4)}</div>
     <div id="lprev"></div>
-    ${has ? `<p class="hint" style="margin-top:0">Plants already placed stay put wherever they still fit. Every tray is set to this spot size.</p>` : ''}
+    <p class="hint" style="margin-top:0">Count them the way you see the room from the door. ${has ? 'Plants already placed stay where they still fit.' : 'If a spot in the grid has no tray, delete that tray afterward and its spot stays empty.'}</p>
   `, {saveLabel: has ? 'Save layout' : 'Create layout', onSave:() => {
     const d = fd();
-    const count = clamp(d.count,1,48), tr = clamp(d.trows,1,12), tc = clamp(d.tcols,1,12), sr = clamp(d.srows,1,20), sc = clamp(d.scols,1,20);
-    if(tr*tc < count) return toast(`${tr} × ${tc} only fits ${tr*tc} trays. Add more rows or trays per row.`);
-    const sorted = r.trays.slice().sort((a,b) => a.pos - b.pos);
-    const removed = sorted.slice(count);
-    const lost = removed.reduce((a,t) => a + Object.keys(t.cells || {}).length, 0);
-    if(lost && !confirm(`Going down to ${count} trays removes ${removed.length} tray${removed.length > 1 ? 's' : ''} with ${lost} placed plant${lost > 1 ? 's' : ''}. Continue?`)) return;
-    const kept = sorted.slice(0, count);
-    kept.forEach((t,i) => { t.rows = sr; t.cols = sc; t.pos = i; Object.keys(t.cells || {}).forEach(k => { const [a,b] = k.split('-').map(Number); if(a >= sr || b >= sc) delete t.cells[k]; }); });
-    const names = new Set(kept.map(t => t.name));
-    for(let i = kept.length; i < count; i++){
-      let n = i + 1; while(names.has(`Tray ${n}`)) n++; names.add(`Tray ${n}`);
-      kept.push({id:uid(), name:`Tray ${n}`, rows:sr, cols:sc, cells:{}, pos:i});
+    const tr = clamp(d.trows,1,12), tc = clamp(d.tcols,1,12), sr = clamp(d.srows,1,20), sc = clamp(d.scols,1,20);
+    const prune = t => { t.rows = sr; t.cols = sc; Object.keys(t.cells || {}).forEach(k => { const [a,b] = k.split('-').map(Number); if(a >= sr || b >= sc) delete t.cells[k]; }); };
+    if(has && L.rows === tr && L.cols === tc){
+      r.trays.forEach(prune);
+    } else {
+      const count = tr*tc;
+      const sorted = r.trays.slice().sort((a,b) => a.pos - b.pos);
+      const removed = sorted.slice(count);
+      const lost = removed.reduce((a,t) => a + Object.keys(t.cells || {}).length, 0);
+      if(lost && !confirm(`This removes ${removed.length} tray${removed.length > 1 ? 's' : ''} with ${lost} placed plant${lost > 1 ? 's' : ''}. Continue?`)) return;
+      const kept = sorted.slice(0, count);
+      kept.forEach((t,i) => { prune(t); t.pos = i; });
+      const names = new Set(kept.map(t => t.name));
+      for(let i = kept.length; i < count; i++){
+        let n = i + 1; while(names.has(`Tray ${n}`)) n++; names.add(`Tray ${n}`);
+        kept.push({id:uid(), name:`Tray ${n}`, rows:sr, cols:sc, cells:{}, pos:i});
+      }
+      r.trays = kept;
     }
-    r.trays = kept; r.layout = {rows:tr, cols:tc};
+    r.layout = {rows:tr, cols:tc};
     save(); closeModal(); render(); toast(has ? 'Layout updated' : 'Layout created. Now place your strains.');
   }, mount:() => {
     const f = n => $(`#mform [name=${n}]`);
-    let touched = has;
+    ['trows','tcols'].forEach(n => f(n).max = 12); ['srows','scols'].forEach(n => f(n).max = 20);
     const preview = () => {
-      const count = clamp(f('count').value,1,48), tr = clamp(f('trows').value,1,12), tc = clamp(f('tcols').value,1,12), sr = clamp(f('srows').value,1,20), sc = clamp(f('scols').value,1,20);
-      const fits = tr*tc >= count;
-      const dr = Math.min(sr, 10), dc = Math.min(sc, 10);
-      const tw = Math.max(24, Math.min(64, Math.floor((260 - (tc-1)*6) / tc)));
-      let h = `<div class="lp" style="grid-template-columns:repeat(${tc},${tw}px)">`;
-      for(let i = 0; i < tr*tc; i++){
-        if(i >= count){ h += `<div class="e" style="height:${Math.round(tw*dr/dc)}px"></div>`; continue; }
-        h += tw >= 40 ? `<div class="t" style="grid-template-columns:repeat(${dc},5px)">${'<i class="d"></i>'.repeat(dr*dc)}</div>` : `<div class="t" style="height:${Math.round(tw*dr/dc)}px"></div>`;
-      }
-      h += `</div><div class="lpsum">${fits ? `${count} tray${count > 1 ? 's' : ''} · ${sr*sc} spots each · <b style="color:var(--text)">${count*sr*sc} plant spots</b>` : `<span style="color:var(--crit)">${tr} × ${tc} only fits ${tr*tc} trays</span>`}</div>`;
+      const tr = clamp(f('trows').value,1,12), tc = clamp(f('tcols').value,1,12), sr = clamp(f('srows').value,1,20), sc = clamp(f('scols').value,1,20);
+      // Size dots so each tray outline hugs its dots and grows as plants are added
+      const per = Math.floor((270 - (tc-1)*8) / tc);
+      const d = Math.max(2, Math.min(8, Math.floor((per - 10) / (sc*1.6 - 0.6))));
+      const g = Math.max(1, Math.round(d*0.6)), pad = Math.max(3, Math.round(d*0.8));
+      const dots = tr*tc*sr*sc <= 4000;
+      let h = `<div class="lp" style="grid-template-columns:repeat(${tc},max-content);--d:${d}px;--g:${g}px;--pad:${pad}px">`;
+      for(let i = 0; i < tr*tc; i++) h += dots
+        ? `<div class="t" style="grid-template-columns:repeat(${sc},${d}px)">${'<i class="d"></i>'.repeat(sr*sc)}</div>`
+        : `<div class="tb" style="width:${sc*d + (sc-1)*g + 2*pad}px;height:${sr*d + (sr-1)*g + 2*pad}px"></div>`;
+      h += `</div><div class="lpsum">${tr*tc} tray${tr*tc > 1 ? 's' : ''} · ${sr*sc} plants each · <b style="color:var(--text)">${tr*tc*sr*sc} plants in the room</b></div>`;
       $('#lprev').innerHTML = h;
     };
-    f('count').addEventListener('input', () => {
-      if(!touched){ const n = clamp(f('count').value,1,48), c = n <= 1 ? 1 : n <= 4 ? 2 : Math.ceil(Math.sqrt(n)); f('tcols').value = c; f('trows').value = Math.ceil(n/c); }
-      preview();
-    });
-    ['trows','tcols'].forEach(n => f(n).addEventListener('input', () => { touched = true; preview(); }));
-    ['srows','scols'].forEach(n => f(n).addEventListener('input', preview));
+    wireSteppers(preview);
+    $('#mform').addEventListener('input', preview);
     preview();
   }});
 }
@@ -1253,8 +1596,8 @@ function trayForm(roomId, tid, pos){
   const L = ensureLayout(r), ref = r.trays[0];
   openModal(t ? 'Edit tray' : 'Add a tray', `
     ${field('Tray name', inp('name', t ? t.name : `Tray ${r.trays.length + 1}`, 'required'))}
-    <div class="grid2">${field('Rows of plants', numInp('rows', t ? t.rows : (ref ? ref.rows : 4), '1'))}${field('Plants per row', numInp('cols', t ? t.cols : (ref ? ref.cols : 4), '1'))}</div>
-    <p class="hint">Up to 20 × 20. Shrinking a tray removes plants placed outside the new size.</p>
+    <div class="q"><div class="qt">How many plants fit in this tray?</div>${dims('cols', t ? t.cols : (ref ? ref.cols : 4), 'rows', t ? t.rows : (ref ? ref.rows : 4))}</div>
+    <p class="hint">Up to 20 × 20. Making a tray smaller removes plants placed outside the new size.</p>
   `, {onSave:() => {
     const d = fd();
     const rows = Math.max(1, Math.min(20, Math.round(num(d.rows) || 1))), cols = Math.max(1, Math.min(20, Math.round(num(d.cols) || 1)));
@@ -1269,7 +1612,8 @@ function trayForm(roomId, tid, pos){
       obj.pos = p; r.trays.push(obj);
     }
     save(); closeModal(); render();
-  }, extra: t ? `<button type="button" class="btn danger" data-act="delTray" data-room="${r.id}" data-id="${t.id}">Delete tray</button>` : ''});
+  }, extra: t ? `<button type="button" class="btn danger" data-act="delTray" data-room="${r.id}" data-id="${t.id}">Delete tray</button>` : '',
+  mount:() => { $('#mform [name=rows]').max = 20; $('#mform [name=cols]').max = 20; wireSteppers(); }});
 }
 
 /* Log form */
@@ -1281,11 +1625,11 @@ function logForm(opts){
   const rid = ex ? ex.roomId : (opts.room || (nav.view === 'room' ? nav.id : S.rooms[0].id));
   const d = ex ? ex.data : {};
   const r = room(rid) || S.rooms[0];
-  const plantOpts = (rr, needOne) => [...(needOne ? [] : [['', 'Whole room']]), ...rr.plantings.filter(p => !p.harvested || (ex && ex.plantingId === p.id) || p.id === opts.plant).map(p => [p.id, `${strainName(p.strainId)} (${p.count || 0})`])];
-  const typeSeg = `<div class="segs pills" style="margin-bottom:16px">${Object.keys(LOG_TYPES).map(t => `<button type="button" class="${t === type ? 'on' : ''}" data-act="logType" data-type="${t}">${I(LOG_TYPES[t].ico)} ${LOG_TYPES[t].label}</button>`).join('')}</div>`;
+  const plantOpts = (rr, needOne) => [['', needOne ? 'Whole room (all strains)' : 'Whole room'], ...rr.plantings.filter(p => !p.harvested || (ex && ex.plantingId === p.id) || p.id === opts.plant).map(p => [p.id, `${strainName(p.strainId)} (${p.count || 0})${p.mother ? ' · mother' : vtray(rr, p.trayId) ? ' · ' + vtray(rr, p.trayId).name : ''}`])];
+  const typeSeg = `<div class="segs pills" style="margin-bottom:16px">${Object.keys(LOG_TYPES).filter(t => !LOG_TYPES[t].auto).map(t => `<button type="button" class="${t === type ? 'on' : ''}" data-act="logType" data-type="${t}">${I(LOG_TYPES[t].ico)} ${LOG_TYPES[t].label}</button>`).join('')}</div>`;
   let body = ex ? '' : typeSeg;
   body += field('Room', sel('roomId', S.rooms.map(x => [x.id, x.name]), r.id)) + field('When', inp('date', ex ? ex.date : nowLocal(), 'type="datetime-local"'));
-  if(type !== 'env') body += field(type === 'harvest' ? 'Strain' : 'Applies to', `<select name="plantingId" id="plantSel">${plantOpts(r, type === 'harvest').map(([v,l]) => `<option value="${v}" ${(ex ? ex.plantingId : opts.plant) === v ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>`);
+  if(type !== 'env') body += field(type === 'harvest' ? 'What was harvested' : 'Applies to', `<select name="plantingId" id="plantSel">${plantOpts(r, type === 'harvest').map(([v,l]) => `<option value="${v}" ${(ex ? ex.plantingId : opts.plant) === v ? 'selected' : ''}>${esc(l)}</option>`).join('')}</select>`);
   const nl = U.n.label();
   if(type === 'water' || type === 'feed'){
     if(type === 'feed') body += field('Recipe', sel('recipe', [['','— None / custom —'], ...S.recipes.map(x => [x.id, x.name])], d.recipe)) + (S.recipes.length ? '' : `<p class="hint">Save mixes under More → Feed recipes to pick them here.</p>`);
@@ -1304,8 +1648,9 @@ function logForm(opts){
     body += `<p class="hint">The pre-harvest interval is on the product label. You’ll get a warning if it runs past a harvest date.</p>`;
   }
   if(type === 'harvest'){
-    body += `<div class="grid2">${field(`Wet weight (${U.w.label()})`, numInp('wet', d.wet != null ? inVal('w', d.wet) : ''))}${field(`Dry weight (${U.w.label()})`, numInp('dry', d.dry != null ? inVal('w', d.dry) : ''))}</div>`;
-    body += `<p class="hint">Log it at chop with the wet weight. Come back and tap this entry to add the dry weight later.</p>`;
+    body += `<div class="grid2">${field(`Wet weight (${U.w.label()})`, numInp('wet', d.wet != null ? inVal('w', d.wet) : ''))}${field(`Trimmed weight (${U.w.label()})`, numInp('dry', d.dry != null ? inVal('w', d.dry) : ''))}</div>`;
+    body += `<div id="ratioOut" class="muted small" style="margin:-6px 0 12px"></div>`;
+    body += `<p class="hint">Trimmed weight is the final yield. Log the wet weight at chop and leave trimmed blank. You’ll get a reminder to come back and add it.</p>`;
   }
   body += field('Notes', `<textarea name="notes">${esc(d.notes || '')}</textarea>`);
   openModal(ex ? `Edit ${LOG_TYPES[type].label.toLowerCase()} entry` : 'New log entry', body, {
@@ -1315,6 +1660,10 @@ function logForm(opts){
     mount:() => {
       const rs = $('#mform [name=roomId]');
       rs.addEventListener('change', () => { const rr = room(rs.value); const ps = $('#plantSel'); if(ps) ps.innerHTML = plantOpts(rr, type === 'harvest').map(([v,l]) => `<option value="${v}">${esc(l)}</option>`).join(''); });
+      if(type === 'harvest'){
+        const upd = () => { const w = U.w.from(num($('#mform [name=wet]').value)), t = U.w.from(num($('#mform [name=dry]').value)); $('#ratioOut').innerHTML = w && t ? `Trimmed is <b style="color:var(--gold)">${ratioText(w, t)}</b>` : ''; };
+        $('#mform').addEventListener('input', upd); upd();
+      }
       if(type === 'env'){
         const upd = () => { const t = U.t.from(num($('#mform [name=temp]').value)), h = num($('#mform [name=rh]').value); const v = vpd(t,h); $('#vpdOut').innerHTML = v != null ? `${round(v,2)} <span class="small muted">kPa</span>` : '—'; };
         $('#mform').addEventListener('input', upd); upd();
@@ -1336,16 +1685,23 @@ function saveLog(type, ex){
   if(type === 'ipm') Object.assign(data, {product:d.product, method:d.method, phi:num(d.phi)});
   if(type === 'harvest'){
     Object.assign(data, {wet:U.w.from(num(d.wet)), dry:U.w.from(num(d.dry))});
-    if(!d.plantingId) return toast('Choose which strain was harvested');
+    if(data.wet == null && data.dry == null) return toast('Enter the wet weight');
+    const rr = room(d.roomId), others = runHarvestLogs(rr).filter(l => !ex || l.id !== ex.id);
+    if(!d.plantingId && others.some(l => l.plantingId)) return toast('This run is weighed by strain. Use Weigh on the room instead.');
+    if(d.plantingId && others.some(l => !l.plantingId)) return toast('This run has a whole-room weight. Use Weigh on the room to switch to strains.');
+    if(d.plantingId && others.some(l => l.plantingId === d.plantingId)) return toast('That strain already has a weight. Use Weigh on the room to edit it.');
+    const hp = planting(rr, d.plantingId); if(hp){ data.strainId = hp.strainId; data.count = hp.count; }
   }
   if(type === 'env' && data.temp == null && data.rh == null && data.co2 == null) return toast('Enter at least one reading');
   const r = room(d.roomId);
   const obj = ex || {id:uid(), type};
+  if(ex && ex.data && ex.data.closed) data.closed = true;
   Object.assign(obj, {roomId:d.roomId, plantingId:d.plantingId || null, date:d.date || nowLocal(), data});
   if(!ex) S.logs.push(obj);
   if(type === 'harvest'){
     const p = planting(r, obj.plantingId);
-    if(p){ p.harvested = obj.date.slice(0,10); p.wet = data.wet; p.dry = data.dry; }
+    if(p){ p.harvested = p.harvested || obj.date.slice(0,10); p.wet = data.wet; p.dry = data.dry; }
+    else r.plantings.forEach(x => { if(!x.harvested) x.harvested = obj.date.slice(0,10); });
     if(r.plantings.every(p => p.harvested) && r.stage !== 'Dry' && r.stage !== 'Cure'){ r.stage = 'Dry'; r.stageDate = obj.date.slice(0,10); }
   }
   save(); closeModal(); render();
@@ -1431,12 +1787,113 @@ function mixCalc(id){
   }});
 }
 
+/* Weigh: one screen, one row per strain */
+function weighForm(roomId, runId){
+  const r = room(roomId); if(!r) return;
+  const run = runId ? r.runs.find(x => x.id === runId) : null;
+  const open = run ? (run.harvestLogIds || []).map(id => S.logs.find(l => l.id === id)).filter(Boolean) : runHarvestLogs(r);
+  const wholeLog = open.find(l => !l.plantingId && !l.data.strainId);
+  const runRows = () => {
+    const sl = open.filter(l => l !== wholeLog), used = new Set();
+    const out = (run.plantings || []).map((rp, i) => { const l = sl.find(x => !used.has(x) && logStrain(r, x) === rp.strainId); if(l) used.add(l); return {key:l ? l.id : 'rp' + i, strainId:rp.strainId, count:rp.count, log:l, rp}; });
+    sl.filter(l => !used.has(l)).forEach(l => out.push({key:l.id, strainId:logStrain(r, l), count:logCount(r, l), log:l}));
+    return out;
+  };
+  const rows = run
+    ? (wholeLog && open.length === 1 ? [] : runRows())
+    : r.plantings.filter(p => !p.mother).map(p => ({key:p.id, p, strainId:p.strainId, count:p.count, log:open.find(l => l.plantingId === p.id)}));
+  let mode = wholeLog && !rows.some(x => x.log) ? 'room' : 'strain';
+  if(!rows.length) mode = 'room';
+  const wl = U.w.label();
+  const v = (l, k) => l && l.data[k] != null ? inVal('w', l.data[k]) : '';
+  const firstDate = (open[0] && open[0].date.slice(0,10)) || today();
+  openModal(run ? `Weights · run ended ${fmtDate(run.endDate)}` : `Weigh · ${r.name}`, `
+    ${run ? `<p class="hint" style="margin-top:0">${esc(r.name)} · ${fmtDate(run.startDate || run.flipDate, true)} → ${fmtDate(run.endDate, true)}. These weights stay with this past run and don’t affect the room’s current run.</p>` : ''}
+    ${rows.length && (!run || !wholeLog) ? `<div class="segs pills" style="margin-bottom:16px"><button type="button" data-mode="strain" class="${mode === 'strain' ? 'on' : ''}">By strain</button><button type="button" data-mode="room" class="${mode === 'room' ? 'on' : ''}">Whole room</button></div>` : ''}
+    <input type="hidden" name="mode" value="${mode}">
+    <div id="byStrain" style="display:${mode === 'strain' ? 'block' : 'none'}">
+      <div class="wtable"><div class="h">Strain</div><div class="h">Wet (${wl})</div><div class="h">Trimmed</div>
+      ${rows.map(x => `<div class="n"><span class="dot" style="background:${strainColor(x.strainId)};margin-right:7px"></span><b style="font-weight:600">${esc(strainName(x.strainId))}</b><div class="muted small" id="rr_${x.key}">${x.count ? `× ${x.count}` : ''}</div></div>
+        <div class="c"><input name="w_${x.key}" type="number" inputmode="decimal" step="any" value="${v(x.log,'wet')}" aria-label="${esc(strainName(x.strainId))} wet weight"></div>
+        <div class="c"><input name="t_${x.key}" type="number" inputmode="decimal" step="any" value="${v(x.log,'dry')}" aria-label="${esc(strainName(x.strainId))} trimmed weight"></div>`).join('')}
+      </div>
+    </div>
+    <div id="byRoom" style="display:${mode === 'room' ? 'block' : 'none'}">
+      <div class="grid2">${field(`Wet weight (${wl})`, numInp('w_room', v(wholeLog,'wet')))}${field(`Trimmed weight (${wl})`, numInp('t_room', v(wholeLog,'dry')))}</div>
+    </div>
+    <div class="wtot" id="wtot"></div>
+    ${run ? '' : field('Harvest date', inp('date', firstDate, 'type="date"'))}
+    <p class="hint">Trimmed weight is the final yield. Enter wet weights at chop and leave trimmed blank, then come back here when trimming is done.</p>
+  `, {saveLabel:'Save weights', onSave:() => {
+    const d = fd(); const date = d.date || firstDate; const at = date + 'T' + nowLocal().slice(11);
+    const val = k => U.w.from(num(d[k]));
+    if(d.mode === 'strain'){
+      const any = rows.some(x => val('w_' + x.key) != null || val('t_' + x.key) != null);
+      if(!any) return toast('Enter at least one weight');
+      if(wholeLog && (wholeLog.data.wet != null || wholeLog.data.dry != null) && !confirm('Replace the whole-room weight with these strain weights?')) return;
+      if(wholeLog) S.logs = S.logs.filter(l => l !== wholeLog);
+      rows.forEach(x => {
+        const wet = val('w_' + x.key), dry = val('t_' + x.key);
+        if(x.log){
+          if(wet == null && dry == null && !run){ S.logs = S.logs.filter(l => l !== x.log); return; }
+          Object.assign(x.log.data, {wet, dry, strainId:x.strainId, count:x.count});
+        } else if(wet != null || dry != null){
+          const nl = {id:uid(), type:'harvest', roomId:r.id, plantingId:x.p ? x.p.id : null, date:run ? run.endDate + 'T12:00' : at, data:{wet, dry, strainId:x.strainId, count:x.count, notes:'', closed:!!run}};
+          S.logs.push(nl); x.log = nl;
+          if(run){ run.harvestLogIds = run.harvestLogIds || []; run.harvestLogIds.push(nl.id); }
+        }
+        if(x.p && (wet != null || dry != null)){ x.p.harvested = x.p.harvested || date; x.p.wet = wet; x.p.dry = dry; }
+        if(run){ const rp = x.rp || run.plantings.find(q => q.strainId === x.strainId); if(rp){ rp.wet = wet; rp.dry = dry; if(!rp.harvested && (wet != null || dry != null)) rp.harvested = run.endDate; } }
+      });
+    } else {
+      const wet = val('w_room'), dry = val('t_room');
+      if(wet == null && dry == null) return toast('Enter the wet weight');
+      const strainLogs = open.filter(l => l !== wholeLog);
+      if(strainLogs.length && !confirm('Replace the strain weights with one whole-room weight?')) return;
+      S.logs = S.logs.filter(l => !strainLogs.includes(l));
+      if(run) run.harvestLogIds = (run.harvestLogIds || []).filter(id => !strainLogs.some(l => l.id === id));
+      if(wholeLog) Object.assign(wholeLog.data, {wet, dry});
+      else { const nl = {id:uid(), type:'harvest', roomId:r.id, plantingId:null, date:run ? run.endDate + 'T12:00' : at, data:{wet, dry, notes:'', closed:!!run}}; S.logs.push(nl); if(run){ run.harvestLogIds = run.harvestLogIds || []; run.harvestLogIds.push(nl.id); } }
+      if(!run) r.plantings.forEach(x => { if(!x.mother && !x.harvested) x.harvested = date; });
+    }
+    if(!run && r.plantings.length && r.plantings.every(x => x.harvested) && !['Dry','Cure','Empty'].includes(r.stage)){ r.stage = 'Dry'; r.stageDate = date; }
+    save(); closeModal(); render();
+    const y = yieldOf(run ? (run.harvestLogIds || []).map(id => S.logs.find(l => l.id === id)).filter(Boolean) : runHarvestLogs(r));
+    toast(y.pending.length ? 'Wet weights saved. Add trimmed weights when trimming is done.' : 'Weights saved');
+  }, mount:() => {
+    const f = $('#mform');
+    const sum = () => {
+      const m = f.querySelector('[name=mode]').value;
+      let W = null, T = null, plants = 0;
+      const add = (a, b) => b == null ? a : (a || 0) + b;
+      if(m === 'strain') rows.forEach(x => {
+        const w = U.w.from(num(f.querySelector(`[name=w_${x.key}]`).value)), t = U.w.from(num(f.querySelector(`[name=t_${x.key}]`).value));
+        W = add(W, w); T = add(T, t); plants += x.count || 0;
+        const el = $('#rr_' + x.key); if(el) el.innerHTML = [x.count ? `× ${x.count}` : '', w && t ? `<span style="color:var(--gold)">${round(t/w*100,1)}%</span>` : '', t != null && x.count ? `${show('w', t / x.count)}/plant` : ''].filter(Boolean).join(' · ');
+      }); else { W = U.w.from(num(f.querySelector('[name=w_room]').value)); T = U.w.from(num(f.querySelector('[name=t_room]').value)); plants = rows.reduce((a,x) => a + (x.count||0), 0) || (run ? run.plants : 0); }
+      $('#wtot').innerHTML = `<span>Wet<br><b>${show('w', W)}</b></span><span>Trimmed<br><b style="color:var(--gold)">${show('w', T)}</b></span><span>Trimmed vs wet<br><b>${W && T ? round(T/W*100,1) + '%' : '—'}</b></span>${plants ? `<span>Per plant<br><b>${T != null ? show('w', T / plants) : '—'}</b></span>` : ''}`;
+    };
+    f.addEventListener('input', sum);
+    f.addEventListener('click', e => {
+      const b = e.target.closest('[data-mode]'); if(!b) return;
+      f.querySelector('[name=mode]').value = b.dataset.mode;
+      f.querySelectorAll('[data-mode]').forEach(x => x.classList.toggle('on', x === b));
+      $('#byStrain').style.display = b.dataset.mode === 'strain' ? 'block' : 'none';
+      $('#byRoom').style.display = b.dataset.mode === 'room' ? 'block' : 'none';
+      sum();
+    });
+    sum();
+  }});
+}
+
 /* Finish run */
 function finishRun(id){
   const r = room(id);
-  if(!confirm(`Finish this run in ${r.name}?\n\nYields are saved to Past runs, and the room is cleared for the next run. Logs are kept.`)) return;
-  r.runs.push({id:uid(), startDate:r.startDate, flipDate:r.flipDate, endDate:today(),
-    plantings:r.plantings.map(p => ({strainId:p.strainId, count:p.count, flowerWeeks:p.flowerWeeks, harvested:p.harvested || null, wet:p.wet ?? null, dry:p.dry ?? null}))});
+  const hl = runHarvestLogs(r), pend = yieldOf(hl).pending.length;
+  if(!confirm(`Finish this run in ${r.name}?\n\nYields are saved to Past runs, and the room is cleared for the next run. Logs are kept.${pend ? '\n\nTrimmed weight isn’t in yet. You can still add it later from Past runs.' : ''}`)) return;
+  hl.forEach(l => { l.data.closed = true; });
+  r.runs.push({id:uid(), startDate:r.startDate, flipDate:r.flipDate, endDate:today(), harvestLogIds:hl.map(l => l.id), plants:r.plantings.reduce((a,p) => a + (p.count||0), 0),
+    plantings:r.plantings.map(p => ({strainId:p.strainId, count:p.count, flowerWeeks:p.flowerWeeks, cloneDate:p.cloneDate || null, harvested:p.harvested || null, wet:p.wet ?? null, dry:p.dry ?? null}))});
   r.plantings = []; r.trays.forEach(t => t.cells = {});
   r.stage = 'Empty'; r.stageDate = today(); r.flipDate = null; r.startDate = null;
   S.todos.forEach(t => { if(t.roomId === r.id && t.kind === 'trigger'){ t.done = false; t.doneAt = null; } });
@@ -1497,7 +1954,12 @@ const ACT = {
     save(); closeModal(); go('rooms');
   },
   plantForm:d => plantForm(d.room, d.id),
-  delPlant:d => { const r = room(d.room); if(!confirm('Remove this strain from the room?')) return; r.plantings = r.plantings.filter(p => p.id !== d.id); r.trays.forEach(t => Object.keys(t.cells).forEach(k => { if(t.cells[k] === d.id) delete t.cells[k]; })); save(); closeModal(); render(); },
+  cloneForm:d => cloneForm(d.room, d.id, {tray:d.tray, mother:d.mother}),
+  vtrayForm:d => vtrayForm(d.room, d.id),
+  delVtray:d => { const r = room(d.room); if(!confirm('Delete this tray? Clones in it are kept and listed as not in a tray.')) return; r.vtrays = r.vtrays.filter(t => t.id !== d.id); r.plantings.forEach(p => { if(p.trayId === d.id) p.trayId = null; }); save(); closeModal(); render(); },
+  moveForm:d => moveForm({from:d.from, to:d.to}),
+  weigh:d => weighForm(d.room || d.id, d.run),
+  delPlant:d => { const r = room(d.room); if(!confirm(isVeg(r) ? 'Remove this batch?' : 'Remove this strain from the room?')) return; r.plantings = r.plantings.filter(p => p.id !== d.id); r.trays.forEach(t => Object.keys(t.cells).forEach(k => { if(t.cells[k] === d.id) delete t.cells[k]; })); save(); closeModal(); render(); },
   strainForm:d => strainForm(d.id),
   delStrain:d => { if(!confirm('Delete this strain from the library? Rooms using it will show “Unknown strain”.')) return; S.strains = S.strains.filter(s => s.id !== d.id); save(); closeModal(); render(); },
   trayForm:d => trayForm(d.room, d.id, d.pos),
